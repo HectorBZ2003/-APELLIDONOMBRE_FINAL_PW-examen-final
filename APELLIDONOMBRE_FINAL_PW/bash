@@ -1,0 +1,21 @@
+mkdir APELLIDONOMBRE_FINAL_PW
+cd APELLIDONOMBRE_FINAL_PW
+
+# Archivos principales
+touch index.html
+
+# CSS
+mkdir css
+touch css/estilos.css
+
+# JS
+mkdir js
+touch js/bienvenida.js js/calculos.js js/edad.js js/apis.js js/formulario_matriculacion.js js/formulario_prueba.js
+
+# Paginas
+mkdir paginas
+touch paginas/html_basico.html paginas/productos.html paginas/imagenes.html paginas/banco_tabla.html paginas/banco_miembros.html paginas/galeria.html paginas/operaciones.html paginas/clima.html paginas/paises.html paginas/pokemon.html paginas/rick_morty.html paginas/criptomonedas.html paginas/matriculacion.html paginas/prueba.html paginas/redsocial.html paginas/comentarios.html paginas/noticias.html paginas/multimedia.html paginas/multimedia2.html paginas/multimedia3.html paginas/menu1.html paginas/menu2.html paginas/menu3.html
+
+# Statics
+mkdir statics
+mkdir statics/images statics/audio statics/video
