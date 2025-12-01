@@ -1,0 +1,42 @@
+APELLIDONOMBRE_FINAL_PW/
+│── index.html
+│── css/
+│     └── estilos.css
+│
+│── js/
+│     ├── bienvenida.js
+│     ├── calculos.js
+│     ├── edad.js
+│     ├── apis.js
+│     ├── formulario_matriculacion.js
+│     └── formulario_prueba.js
+│
+│── paginas/
+│     ├── html_basico.html
+│     ├── productos.html
+│     ├── imagenes.html
+│     ├── banco_tabla.html
+│     ├── banco_miembros.html
+│     ├── galeria.html
+│     ├── operaciones.html
+│     ├── clima.html
+│     ├── paises.html
+│     ├── pokemon.html
+│     ├── rick_morty.html
+│     ├── criptomonedas.html
+│     ├── matriculacion.html
+│     ├── prueba.html
+│     ├── redsocial.html
+│     ├── comentarios.html
+│     ├── noticias.html
+│     ├── multimedia.html
+│     ├── multimedia2.html
+│     ├── multimedia3.html
+│     ├── menu1.html
+│     ├── menu2.html
+│     └── menu3.html
+│
+└── statics/
+      ├── images/
+      ├── audio/
+      └── video/
